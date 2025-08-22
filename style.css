@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.big {
+    background-color: #ffffff;
+    height: 55px;
+    width: 100%;
+    display: flex;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+
+}
+
+.small {
+    white-space: nowrap;
+    color: #ecefee;
+    background-color: #1d1e22df;
+    display: flex;
+    height: 40px;
+    overflow-x: scroll;
+    align-items: center;
+    font-size: .8rem;
+    scrollbar-width: none;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.scroll{
+    margin-right: 30px;
+}
+.fscroll{
+    margin-right: 30px;
+    margin-left: 20px;
+}
+img {
+    height: 55px;
+    width: 80px;
+}
+
+.head {
+    color: black;
+}
+
+.pic {
+    width: 80px;
+}
+
+li {
+    display: inline-block;
+    height: 100%;
+    padding: 20px 20px;
+}
+
+ol {
+    height: 100%;
+}
+
+.head li:hover {
+    background-color: green;
+    color: rgb(247, 247, 247);
+}
+
+.part1 {
+    align-content: center;
+}
+
+.searchbar {
+    display: flex;
+    width: 175px;
+    align-items: center;
+    position: relative;
+}
+
+.searchbar input[type=text] {
+    height: 35px;
+    border: 1px solid rgba(128, 128, 128, 0.875);
+    border-radius: 25px;
+}
+
+.searchbar input[type=text]:hover {
+    border: solid green;
+}
+
+.searchbar button {
+    position: absolute;
+    right: 10px;
+    height: 30px;
+    border: none;
+    border-radius: 100%;
+    transform: translateX(-20px);
+    background-color: #ffffff;
+}
+
+.part2 {
+    display: flex;
+    height: 30px;
+}
+
+.part3 {
+    display: flex;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+    padding-left: 30px;
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    border: none;
+    border-radius: 20px;
+    background-color: lightskyblue;
+    height:40px ;
+    width: 150px;
+    margin-top: 8px;
+}
+.login a{
+    text-decoration: none;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+    color: #000;
+    margin-left: 5px;
+
+}
+
+.up {
+    height: 40px;
+    width: 90px;
+    border-radius: 20px;
+    background-color: #04AA6D;
+    border: none;
+    color: aliceblue;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1rem;
+   
+}
+
+.part3 li {
+    border: 1 px solid white;
+    display: flex;
+    position: relative;
+    top: -5px;
+    border-radius: 15px;
+}
+
+.small div:hover {
+    background-color: rgb(0, 0, 0);
+    margin-left: 2px;
+    margin-left: 2px;
+}
